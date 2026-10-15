@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="Pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="div">
+    <header>
+        <h1>Catálogo de Jogos</h1>
+        <p>Faça um catalogo de video jogos</p>
+        <button id="claro">modo claro</button>
+    </header>
+    <main id="main">
+        <section id="sec" class="section">
+            <h1 id="h1">cadastra jogo</h1>
+            <label for="jogo">nome do jogo</label>
+            <input type="text" id="jogo" placeholder="digite o nome do jogo aqui">
+
+            <label for="cat">categoria do jogo</label>
+            <input type="text" id="cat" placeholder="digite a categoria do jogo aqui">
+
+            <label for="preco">preço</label>
+            <input type="text" id="preco" placeholder="coloque o preço do jogo aqui em R$">
+
+            <label for="descricao">descrição</label>
+            <textarea id="descricao" placeholder="digite a descrição aqui"></textarea>
+
+             <label for="autor">desenvolvendor</label>
+            <input type="text" id="autor" placeholder="digite o desenvolvendor">
+            <div class="botoes">
+            <button class="verificar">verificar</button>
+            <button class="postar">postar</button>
+
+            </div>
+            <p id="mensagemerro" class="mensagemerro"></p>
+        </section>
+         <section id="sect" class="previa">
+        <h2>pré-visulização</h2>
+        <div class="card">
+            <h3 id="visualjogo">Nome do jogo</h3>
+            <p id="visualcategoria">Categoria</p>
+            <p id="visualpreco">R$ 0,00</p>
+            <p id="visualdesc">descrição do jogo</p>
+            <p id="visualautor">desenvolvendor</p>
+            </div>
+            </section>
+
+                    <footer>
+                <p>&copy; 2026 - Catalogo de jogos - notendo</p>
+            </footer>
+            <script src="script.js"></script>
+    </main>
+
+
+    </div>
+</body>
+</html>

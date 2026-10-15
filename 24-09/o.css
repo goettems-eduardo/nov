@@ -1,0 +1,73 @@
+.mandar{
+background-color: burlywood;
+width: 450px;
+text-align: center;
+margin: 50px auto;
+border-radius: 25px;
+box-shadow: 0px 5px;
+}
+body{
+    background-color: bisque;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+}
+
+.mandar label{
+    display: block;
+    text-align: left;    
+    margin-top: 10px
+}
+.mandar input{
+    width: 80%;
+}
+
+#mensagem{
+    height: 50px;
+    width: 80%;
+    word-wrap: break-word;
+}
+
+.mandar button{
+width: 30%;
+height: 30px;
+margin: 10px auto;
+box-shadow: 0px 3px brown;
+border-top: 0px;
+border-left: 2px brown solid;
+border-right: 2px brown solid;
+
+}
+
+.visualizacao{
+background-color: burlywood;
+text-align: center;
+width: 450px;
+margin: 50px auto;
+border-radius: 25px;
+min-height: 350px;
+box-shadow: 0px 5px;
+}
+
+.visualizacao h3{
+    text-align: left;
+    border: 0px;
+    margin: 5px;
+}
+.visualizacao p{
+    text-align: left;
+    border: 0px;
+}
+div{
+margin: 20px;
+word-wrap: break-word;
+}
+
+.hell{
+    width: 350px;
+ background-color: burlywood;  
+ margin: 50px auto;
+ border-radius: 50px;
+ box-shadow: 0px 5px;
+}
+

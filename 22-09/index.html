@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+
+</head>
+<body>
+    <h1>aulo dom</h1>
+     <p id="p1">aula incial</p>
+    <img src="image.png" alt="imagem" id="im2">
+    <p id="p2" class="class"></p>
+
+<script>
+
+let nome = "gabriel"
+let paragrafo = document.getElementById("p1");
+console.log(paragrafo)
+paragrafo.innerText="aula DOM alterando o texto do paragrafo"
+let imagem2 = document.getElementById("im2");
+imagem2.src = "https://picsum.photos/200"
+
+let paragrafo2 = document.querySelector("#p2");//. para classe? # para id?
+paragrafo2.innerHTML = "<strong>Paragrafo 2</strong> - Alterando o texto do parágrafo 2";
+    </script>
+    
+
+</body>
+</html>
