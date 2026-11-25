@@ -1,0 +1,21 @@
+let one = document.querySelector("#1")
+let two = document.querySelector("#2")
+let three = document.querySelector("#3")
+let four = document.querySelector("#4")
+let five = document.querySelector("#5")
+let six = document.querySelector("#6")
+let seven = document.querySelector("#7")
+let eight = document.querySelector("#8")
+let nine = document.querySelector("#9")
+let plus = document.querySelector("#+")
+let minus = document.querySelector("#-")
+let zero = document.querySelector("#0")
+let times = document.querySelector("#x")
+let divide = document.querySelector("#/")
+let equals = document.querySelector("#=")
+
+one.addEventListener("click", 1)
+two.addEventListener("click", 2)
+three.addEventListener("click", 3)
+
+
