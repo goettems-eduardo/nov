@@ -99,6 +99,41 @@ font-size: 50px;
     padding: 0px;
     
 }
+a{
+    text-decoration: none;
+    color: black;
+}
+
+a:hover{
+    text-decoration: dotted;
+    color: #147a2f;
+}
+
+.erg{
+    justify-content: center;
+    text-align: center;
+    background-color: #8AB876;
+    max-width: 1800px;
+    min-width: none;
+    max-height: 1000px;
+    margin: auto;
+    margin-top: 30px;
+    padding: 40px;
+}
+
+.right{
+    display: flex;
+    justify-content: start;
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+}
+.leftt{
+    display: flex;
+    justify-content: end;
+    line-break: strict;
+    
+}
+
 .movement{
     display:flex ;
     justify-content: center;    
@@ -111,6 +146,8 @@ font-size: 50px;
     height: 50px;
     background-color: #8AB876;
     margin-right: 25px;
+    display: flex;
+    justify-content: center;
 }
 
 .rad2{
@@ -122,6 +159,22 @@ font-size: 50px;
     margin-left: 25px;
 }
 
+.arrow1{
+    border-top: 15px solid #8AB876;
+    border-right: 25px solid black;
+    border-bottom: 15px solid #8AB876;
+    margin: auto;
+    margin-right: 85px;
+}
+
+
+.arrow2{
+    border-top: 15px solid #8AB876;
+    border-left: 25px solid black;
+    border-bottom: 15px solid #8AB876;
+    margin: auto;
+    margin-left: 85px;
+}
 /* border-top: 50px solid rgba(96, 230, 39, 0.4);
 border-left: 75px solid red;
 border-bottom: 50px solid rgba(96, 230, 39, 0.4);}
@@ -130,5 +183,18 @@ border-bottom: 50px solid rgba(96, 230, 39, 0.4);}
 height: 50px;                         
 background: red; 
 position: absolute; 
-margin-top:25px;
+margin-top:25px;*/
+.agh{
+    max-width: 400px;
+    max-height: 300px
+}
+
+.center{
+    margin: auto;
+    text-align: center;
+    padding: 5px;
+    background-color: #335033;
+    max-width: 600px;
+    min-width: none;
+}
 
