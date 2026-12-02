@@ -21,6 +21,6 @@ botaoclaro = addEventListener("click",claro)
 function claro(){
 var botaoc = document.querySelector("#claro")
 botaoc.classList.toggle("escuro")
-var div = document.querySelector("M")
-div.classList.toggle("dark")
+var element = document.getElementById("main");
+element.classList.toggle("cb");
 }

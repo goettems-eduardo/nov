@@ -119,6 +119,7 @@ a:hover{
     text-align: center;
     width: 90%;
     justify-self: center;
+    padding: 3px;
 }
 
 .voltar{
@@ -203,6 +204,24 @@ a:hover{
     margin: auto;
     margin-left: 85px;
 }
+.DLA{
+    border-top: 15px solid #53863D;
+    border-right: 25px solid black;
+    border-bottom: 15px solid #53863D;
+    margin: auto;
+    margin-right: 85px;
+}
+
+.DRA{
+    border-top: 15px solid #53863D;
+    border-left: 25px solid black;
+    border-bottom: 15px solid #53863D;
+    margin: auto;
+    margin-left: 85px;
+    
+}
+
+
 /* border-top: 50px solid rgba(96, 230, 39, 0.4);
 border-left: 75px solid red;
 border-bottom: 50px solid rgba(96, 230, 39, 0.4);}
@@ -212,10 +231,7 @@ height: 50px;
 background: red; 
 position: absolute; 
 margin-top:25px;*/
-.agh{
-    max-width: 400px;
-    max-height: 300px
-}
+
 
 .center{
     margin: auto;
@@ -227,7 +243,16 @@ margin-top:25px;*/
 }
 
 .dark{
-    background-color: black;
+    background-color: rgba(30, 59, 18, 0.82)
+}
+
+.Dhead{
+    background-color:#1e3b12
+}
+
+
+.Dtext{
+    background-color: #53863D;
 }
 /*to do:
 pick font
