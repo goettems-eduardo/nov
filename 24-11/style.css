@@ -8,7 +8,7 @@ body{
 }
 header{
     background-color:#9BD184;
-    padding: 30px;
+    padding: 1px;
     text-align: center;
     display: flex;
     justify-content: center;
@@ -83,7 +83,7 @@ margin: none;
 
 }
 .w{
-font-size: 50px;
+font-size: 30px;
 }
 .AH{
     max-width: 250px;
@@ -137,13 +137,14 @@ a:hover{
     justify-content: center;
     text-align: center;
     background-color: #8AB876;
-    max-width: 90%;
+    max-width: 100%;
     min-width: none;
     max-height: 1000px;
     margin: auto;
     margin-top: 30px;
     padding: 40px;
     justify-self: center;
+    width: 94%;
 }
 
 .right{
